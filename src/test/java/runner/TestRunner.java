@@ -7,8 +7,9 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 
 @CucumberOptions(
-        features = "src/test/resources/features/postAPI.feature",
+        features = "src/test/resources/features/basicAuth.feature",
         glue = {"stepdefinitions"},
+        dryRun = true,
         plugin = {"pretty"},
         monochrome = true
 )

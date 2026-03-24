@@ -17,7 +17,7 @@ public class BasicAuthSteps {
     @Given("I set base URI")
     public void setBaseURI() {
 
-        RestAssured.baseURI = "https://postman-echo.com";
+        RestAssured.baseURI = "https://postman-echo.com/basic-auth";
 
         request = RestAssured.given();
 
@@ -84,9 +84,7 @@ public class BasicAuthSteps {
     @Then("account should be locked")
     public void accountShouldBeLocked() {
 
-        // ⚠️ This is simulation only
-        // Postman Echo does NOT support account lock
-
+        
         System.out.println("\nAccount lock is NOT supported in this API (simulation only)");
 
         assertTrue(true);

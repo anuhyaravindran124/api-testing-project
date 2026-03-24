@@ -1,5 +1,11 @@
-package stepdefinitions;
-
-public class Oauth1Steps {
-
-}
+//given()
+//    .auth().oauth(
+//        "consumerKey",
+//        "consumerSecret",
+//        "accessToken",
+//        "tokenSecret"
+//    )
+//.when()
+//    .get("https://reqres.in/api/login")
+//.then()
+//    .statusCode(200);
